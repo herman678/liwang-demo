@@ -1,0 +1,1 @@
+import{t as e}from"./training-BC79v0VQ.js";var t={...e,id:`home`,no:`主城`,title:`主城`,en:`Home City`,tagline:`守家 · 落脚`,enTagline:`the place you defend`,layout:{...e.layout,playerSpawn:{x:0,z:2.2,yaw:Math.PI}},waves:[{title:`主城`,sub:`Safe Zone`,enemies:[],wind:0,maxAttackers:0}],next:null};export{t};

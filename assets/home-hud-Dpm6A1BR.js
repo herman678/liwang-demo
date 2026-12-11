@@ -1,0 +1,14 @@
+function e(e,t){if(!t||document.getElementById(`homeui`))return;t.__trainingAutoOnly=!0;let n=document.createElement(`style`);n.textContent=`
+  #homeui{position:fixed;left:18px;top:84px;z-index:9999;color:#e8dfc9;font-family:system-ui,"Noto Serif SC",serif;pointer-events:auto}
+  #homeui .card{background:linear-gradient(180deg,#19120bf2,#0c0905f2);border:1px solid #7b5b2c;border-radius:8px;padding:10px 12px;box-shadow:0 8px 24px #0008;width:220px}
+  #homeui h3{margin:0 0 4px;font-size:15px;color:#e4c074;letter-spacing:2px}
+  #homeui .sub{font-size:10px;color:#a9977c}
+  #homeui .row{display:flex;justify-content:space-between;font-size:11px;color:#d8c9a9;margin-top:6px}
+  #homeui .row b{color:#ffd77a}
+  #homePortal{position:fixed;right:28px;bottom:28px;z-index:9999;width:86px;height:86px;border-radius:50%;
+    border:2px solid #ffd77a;background:radial-gradient(circle,#5a3a10dd,#1b1208ee);color:#ffe9b0;font:700 14px "Noto Serif SC",serif;
+    cursor:pointer;box-shadow:0 0 28px #ffc84a99,0 0 8px #fff3c0 inset;text-shadow:0 1px 4px #000;pointer-events:auto;animation:homePortalPulse 1.4s ease-in-out infinite}
+  #homePortal:hover{background:radial-gradient(circle,#7a5018ee,#2a1b08ee);box-shadow:0 0 40px #ffd15aee}
+  @keyframes homePortalPulse{0%,100%{box-shadow:0 0 18px #ffc84a88}50%{box-shadow:0 0 34px #ffe08add,0 0 10px #fff3c0 inset}}
+  #homeHint{position:fixed;right:32px;bottom:122px;z-index:9999;color:#a9977c;font:11px "Noto Serif SC",serif;pointer-events:none}
+  `,document.head.appendChild(n);let r=document.createElement(`div`);r.id=`homeui`,r.innerHTML=`<div class="card"><h3>主城</h3><div class="sub">守家之地 · 安全区</div><div class="row"><span>状态</span><b>安全</b></div><div class="row"><span>入口</span><b>练功房</b></div></div>`,document.body.appendChild(r);let i=document.createElement(`button`);i.id=`homePortal`,i.textContent=`练功房`,document.body.appendChild(i);let a=document.createElement(`div`);a.id=`homeHint`,a.textContent=`点击光圈进入练功房`,document.body.appendChild(a),i.onclick=()=>{let e=new URLSearchParams(location.search);e.set(`level`,`training`),e.delete(`wave`),location.href=`${location.pathname}?${e.toString()}`}}export{e as setupHome};
